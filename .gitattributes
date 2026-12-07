@@ -1,0 +1,4 @@
+# The bundled runtime payload and runtime lock are integrity-checked
+# byte-for-byte. Never let Git normalize line endings.
+.setup-payload/** -text
+runtime-lock.json -text
