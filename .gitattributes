@@ -1,3 +1,6 @@
+# JSON records must stay canonical: compact JSON with a single trailing LF.
+*.json text eol=lf
+
 # The bundled runtime payload and runtime lock are integrity-checked
 # byte-for-byte. Never let Git normalize line endings.
 .setup-payload/** -text
